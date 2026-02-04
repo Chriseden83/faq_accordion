@@ -9,14 +9,14 @@ const Question = ({ item, isOpen, onToggle, index }) => {
           onClick={onToggle}
           aria-expanded={isOpen}
           aria-controls={`answer-${index}`}
-          className={`w-full flex justify-between items-center py-4 text-left hover:text-accent focus-visible:outline-none focus-visible:none focus-visible:ring-accent ${isOpen ? 'border-b-none' : 'border-b border-purple-light'}`}
+          className={`w-full flex justify-between items-center py-4 text-left hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${isOpen ? 'border-b-none' : 'border-b border-purple-light'}`}
         >
           <span className="max-w-[clamp(225px,60vw,449px)] text-body font-semibold">
             {item.question}
           </span>
           <img
             src={isOpen ? minus : plus}
-            alt={isOpen ? 'collapse' : 'expand'}
+            alt={isOpen ? 'close faq answer' : 'show faq answer'}
             className="shrink-0"
           />
         </button>
